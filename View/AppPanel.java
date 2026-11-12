@@ -1,10 +1,50 @@
 package View;
 
-import javax.swing.JButton;
-import javax.swing.JPanel;
+import java.awt.Color;
+import java.awt.Font;
+import java.awt.GridLayout;
+import java.awt.event.ActionListener;
+import javax.swing.*;
 
 public class AppPanel extends JPanel {
-    public AppPanel() {
-        add(new JButton("PLAY"));
+    public JButton startBtn;
+    public JToggleButton toggleBtn;
+
+    public void toggleMode() {
+        toggleBtn.setText(toggleBtn.isSelected()? "ON" : "OFF");
+        toggleBtn.setForeground(toggleBtn.isSelected()? Color.BLACK : Color.red);
+    }
+
+    public AppPanel(ActionListener listener) {
+        setLayout(new GridLayout(3, 1, 10, 10));
+
+        startBtn = new JButton("▶");
+        startBtn.addActionListener(listener);
+        startBtn.setActionCommand("start");
+        startBtn.setSize(30, 30);
+        startBtn.setForeground(Color.BLACK);
+        startBtn.setBackground(Color.lightGray);
+        startBtn.setBorderPainted(false);
+        startBtn.setFocusPainted(false);
+
+
+        toggleBtn = new JToggleButton("OFF");
+        toggleBtn.addActionListener(listener);
+        toggleBtn.setFocusPainted(false);
+        toggleBtn.setActionCommand("toggle");
+        toggleBtn.setSize(30, 30);
+        toggleBtn.setForeground(Color.RED);
+        toggleBtn.setBackground(Color.lightGray);
+        toggleBtn.setBorderPainted(false);
+
+
+        JLabel title = new JLabel("CyberSchool");
+
+        title.setFont(new Font("Segoe UI", Font.BOLD, 30));
+        title.setForeground(Color.black);
+        title.setBackground(Color.gray);
+        add(title);
+        add(startBtn);
+        add(toggleBtn);
     }
 }

@@ -1,28 +1,26 @@
 package Controller;
-import java.awt.event.ActionEvent;
-import java.awt.event.ActionListener;
-
 import Model.CSModel;
 import View.CSFrame;
+import java.awt.event.ActionEvent;
+import java.awt.event.ActionListener;
 /**
  * CSModel
  */
 public class CSController implements ActionListener {
-    CSFrame view;
     CSModel model;
+    CSFrame frame;
 
     public CSController() {
-        this.model = new CSModel();
-        this.view = new CSFrame(this);
+        model = new CSModel();
+        frame = new CSFrame(this);
     }
 
     @Override
     public void actionPerformed(ActionEvent e) {
         switch (e.getActionCommand()) {
-            case "":
-                
+            case "toggle":
+                frame.appPanel.toggleMode();
                 break;
-        
             default:
                 break;
         }
@@ -31,4 +29,5 @@ public class CSController implements ActionListener {
     public static void main(String[] args) {
         new CSController();
     }
+
 }
