@@ -3,12 +3,14 @@ import Model.CSModel;
 import View.CSFrame;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
+
 /**
  * CSModel
  */
 public class CSController implements ActionListener {
     CSModel model;
     CSFrame frame;
+  
 
     public CSController() {
         model = new CSModel();
@@ -25,9 +27,4 @@ public class CSController implements ActionListener {
                 break;
         }
     }
-
-    public static void main(String[] args) {
-        new CSController();
-    }
-
 }
