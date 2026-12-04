@@ -1,0 +1,51 @@
+
+[
+    {
+        "name": "Phishing",
+        "desc": "kurs ueber phishing",
+        "questions": [
+             {
+                "text": "was dat",
+                 "answer": "dass",
+                "tip": "dat"
+            },
+            {
+                "text": "was dat",
+                "answer": "dass",
+                "tip": "dat"
+            }
+        ]
+    },
+  {
+    "name": "Nmap",
+    "desc": "kurs ueber nmap",
+    "questions": [
+      {
+        "text": "was dat",
+        "answer": "dass",
+        "tip": "dat"
+      },
+      {
+        "text": "was dat",
+        "answer": "dass",
+        "tip": "dat"
+      }
+    ]
+  },
+  {
+    "name": "hacking",
+    "desc": "kurs ueber hacking",
+    "questions": [
+      {
+        "text": "was dat",
+        "answer": "dass",
+        "tip": "dat"
+      },
+      {
+        "text": "was dat",
+        "answer": "dass",
+        "tip": "dat"
+      }
+    ]
+  }
+]

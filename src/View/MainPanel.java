@@ -1,4 +1,4 @@
-package View;
+package src.View;
 
 import java.awt.Color;
 import java.awt.Font;
@@ -6,7 +6,7 @@ import java.awt.GridLayout;
 import java.awt.event.ActionListener;
 import javax.swing.*;
 
-public class AppPanel extends JPanel {
+public class MainPanel extends JPanel {
     public JButton startBtn;
     public JToggleButton toggleBtn;
 
@@ -15,7 +15,7 @@ public class AppPanel extends JPanel {
         toggleBtn.setForeground(toggleBtn.isSelected()? Color.BLACK : Color.red);
     }
 
-    public AppPanel(ActionListener listener) {
+    public MainPanel(ActionListener listener) {
         setLayout(new GridLayout(3, 1, 10, 10));
 
         startBtn = new JButton("▶");
@@ -30,13 +30,12 @@ public class AppPanel extends JPanel {
 
         toggleBtn = new JToggleButton("OFF");
         toggleBtn.addActionListener(listener);
-        toggleBtn.setFocusPainted(false);
         toggleBtn.setActionCommand("toggle");
         toggleBtn.setSize(30, 30);
         toggleBtn.setForeground(Color.RED);
         toggleBtn.setBackground(Color.lightGray);
         toggleBtn.setBorderPainted(false);
-
+        toggleBtn.setFocusPainted(false);
 
         JLabel title = new JLabel("CyberSchool");
 

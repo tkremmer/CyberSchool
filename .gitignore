@@ -22,6 +22,8 @@ bin/
 
 # VS Code
 .vscode/
+.idea/
+
 
 # Gradle
 .gradle/
