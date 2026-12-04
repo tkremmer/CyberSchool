@@ -1,7 +1,6 @@
 
 # Compiled Java files
 *.class
-*.jar
 *.war
 *.ear
 
