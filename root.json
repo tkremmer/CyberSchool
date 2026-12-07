@@ -1,50 +1,94 @@
-
 [
-    {
-        "name": "Phishing",
-        "desc": "kurs ueber phishing",
-        "questions": [
-             {
-                "text": "was dat",
-                 "answer": "dass",
-                "tip": "dat"
-            },
-            {
-                "text": "was dat",
-                "answer": "dass",
-                "tip": "dat"
-            }
-        ]
-    },
   {
-    "name": "Nmap",
-    "desc": "kurs ueber nmap",
+    "name": "Phishing",
+    "desc": "Lerne, betrügerische Nachrichten und gefälschte Webseiten zu erkennen.",
     "questions": [
       {
-        "text": "was dat",
-        "answer": "dass",
-        "tip": "dat"
+        "text": "Wie nennt man betrügerische Nachrichten, die persönliche Daten stehlen sollen?",
+        "answer": "Phishing",
+        "tip": "Der Begriff klingt wie das englische Wort für Angeln."
       },
       {
-        "text": "was dat",
-        "answer": "dass",
-        "tip": "dat"
+        "text": "Welches Protokoll zeigt an, dass eine Webseite verschlüsselt übertragen wird?",
+        "answer": "HTTPS",
+        "tip": "Achte auf das Schloss-Symbol in der Adresszeile."
+      },
+      {
+        "text": "Wie nennt man ein geheimes Kennwort für ein Benutzerkonto?",
+        "answer": "Passwort",
+        "tip": "Es sollte lang und einzigartig sein."
+      },
+      {
+        "text": "Was sollte man mit einem verdächtigen Link in einer E-Mail tun?",
+        "answer": "Ignorieren",
+        "tip": "Klicke nicht darauf und öffne stattdessen die offizielle Webseite."
+      },
+      {
+        "text": "Wie heißt ein zusätzlicher Anmeldeschritt neben dem Passwort?",
+        "answer": "Zweifaktor",
+        "tip": "Dabei wird die Identität auf zwei Arten geprüft."
       }
     ]
   },
   {
-    "name": "hacking",
-    "desc": "kurs ueber hacking",
+    "name": "Nmap",
+    "desc": "Lerne die Grundlagen des Netzwerkscanners Nmap kennen.",
     "questions": [
       {
-        "text": "was dat",
-        "answer": "dass",
-        "tip": "dat"
+        "text": "Welches Werkzeug kann Geräte und offene Ports in einem Netzwerk finden?",
+        "answer": "Nmap",
+        "tip": "Der Name steht für Network Mapper."
       },
       {
-        "text": "was dat",
-        "answer": "dass",
-        "tip": "dat"
+        "text": "Wie nennt man einen nummerierten Zugangspunkt zu einem Netzwerkdienst?",
+        "answer": "Port",
+        "tip": "Webdienste verwenden häufig die Nummern 80 oder 443."
+      },
+      {
+        "text": "Welcher Nmap-Parameter kann versuchen, das Betriebssystem eines Ziels zu erkennen?",
+        "answer": "-O",
+        "tip": "Der Parameter besteht aus einem Bindestrich und einem Großbuchstaben."
+      },
+      {
+        "text": "Wie nennt man ein Gerät, das mit einem Netzwerk verbunden ist?",
+        "answer": "Host",
+        "tip": "Computer und Server können diese Rolle übernehmen."
+      },
+      {
+        "text": "Welches Protokoll wird häufig für einen einfachen Verbindungstest verwendet?",
+        "answer": "ICMP",
+        "tip": "Ping verwendet dieses Protokoll."
+      }
+    ]
+  },
+  {
+    "name": "Hacking",
+    "desc": "Entdecke grundlegende Begriffe der Cybersicherheit und des Hackings.",
+    "questions": [
+      {
+        "text": "Wie nennt man eine Schwachstelle in einem Computerprogramm?",
+        "answer": "Lücke",
+        "tip": "Angreifer können sie ausnutzen."
+      },
+      {
+        "text": "Wie nennt man schädliche Software?",
+        "answer": "Malware",
+        "tip": "Der Begriff setzt sich aus malicious und software zusammen."
+      },
+      {
+        "text": "Wie heißt ein Angriff, bei dem viele Geräte einen Dienst überlasten?",
+        "answer": "DDoS",
+        "tip": "Die Abkürzung beginnt mit Distributed Denial of Service."
+      },
+      {
+        "text": "Wie nennt man das Ausnutzen einer Sicherheitslücke?",
+        "answer": "Exploit",
+        "tip": "Der Begriff bezeichnet oft ein Programm oder eine Methode."
+      },
+      {
+        "text": "Wie nennt man eine Person, die Sicherheitslücken verantwortungsvoll meldet?",
+        "answer": "Hacker",
+        "tip": "Diese Person untersucht Systeme mit Erlaubnis."
       }
     ]
   }

@@ -11,13 +11,11 @@ import java.io.File;
 public class CSController implements ActionListener {
     CSModel model;
     CSFrame frame;
-    JFileChooser chooser= new JFileChooser();
-
+    JFileChooser chooser = new JFileChooser();
+    
     public CSController() {
-        CSModel.loadCourses("root.txt");
+        CSModel.loadCourses("root.json");
         frame = new CSFrame(this);
-        frame.quizPanel.loadCourses(CSModel.courses);
-
     }
 
     @Override
@@ -66,9 +64,38 @@ public class CSController implements ActionListener {
                 frame.settingsPanel.setVisible(false);
                 frame.appPanel.setVisible(true);
                 frame.spielPanel.setVisible(false);
+                frame.questionPanel.setVisible(false);
+                break;
+            case "exitCourses":
+                frame.topPanel.setVisible(false);
+                frame.quizPanel.setVisible(true);
+                frame.settingsPanel.setVisible(false);
+                frame.appPanel.setVisible(false);
+                frame.spielPanel.setVisible(false);
+                 frame.questionPanel.setVisible(false);
+                break;
+                
+             case "submit":
+                CSModel.loadedQuestion.answered = true;
+                 
+                CSModel.loadedQuestion = CSModel.loaded.getQuestion();
+                if ( CSModel.loadedQuestion == null) {
+                    frame.questionPanel.qLabel.setText("Course finished");
+                }
+                frame.questionPanel.qLabel.setText(CSModel.loadedQuestion.text);
+                CSModel.points++;
                 break;
             default:
-                Course loaded = CSModel.getByName(e.getActionCommand());
+                CSModel.loadByName(e.getActionCommand());
+                frame.topPanel.setVisible(false);
+                frame.quizPanel.setVisible(false);
+                frame.settingsPanel.setVisible(false);
+                frame.appPanel.setVisible(false);
+                frame.spielPanel.setVisible(false);
+                frame.questionPanel.setVisible(true);
+                
+                CSModel.loadedQuestion =CSModel.loaded.getQuestion();
+                frame.questionPanel.qLabel.setText(CSModel.loadedQuestion.text);
                 break;
         }
     }

@@ -15,6 +15,15 @@ public class Course {
         questions.add(q);
     }
     
+    public Question getQuestion() {
+        for (Question q : questions) {
+            if (!q.answered) { 
+                return q;
+            }
+        }
+        return null;
+    }
+    
     public Course() {
 
     }

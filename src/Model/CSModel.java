@@ -7,14 +7,18 @@
      */
     public class CSModel {
         public static  Course[] courses;
-
-        public static Course getByName(String name) {
+        public static Course loaded;
+        public static Question loadedQuestion;
+        public static int points;
+        
+        public static void loadByName(String name) {
             for (Course course : courses) {
                 if (course.name.equals(name)) {
-                    return course;
+                    loaded =  course;
+                    return;
                 }
             }
-            return  null;
+            return ;
         }
 
         public static void loadCourses(String filename)  {

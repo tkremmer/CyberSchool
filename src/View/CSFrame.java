@@ -17,6 +17,7 @@ public class CSFrame extends JFrame{
     public QuizPanel quizPanel;
     public SpielPanel spielPanel;
     public JPanel topPanel;
+    public QuestionPanel questionPanel;
     int visible = 0;
 
     public CSFrame(ActionListener listener) {
@@ -44,6 +45,11 @@ public class CSFrame extends JFrame{
             
         );
         appPanel.setBackground(Color.gray);
+        
+        
+        questionPanel= new QuestionPanel(listener);
+        questionPanel.setBackground(Color.gray);
+        questionPanel.setVisible(false);
 
         settingsPanel = new SettingsPanel(listener);
         settingsPanel.setBorder(
@@ -65,6 +71,7 @@ public class CSFrame extends JFrame{
         content.add(appPanel);
         content.add(quizPanel);
         content.add(spielPanel);
+        content.add(questionPanel);
         content.add(settingsPanel);
         add(content, BorderLayout.CENTER);
         add(topPanel, BorderLayout.NORTH);
