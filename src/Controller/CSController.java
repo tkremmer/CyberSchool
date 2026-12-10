@@ -1,12 +1,10 @@
 package src.Controller;
-import src.Model.CSModel;
-import src.Model.Course;
-import src.View.CSFrame;
-
-import javax.swing.*;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 import java.io.File;
+import javax.swing.*;
+import src.Model.CSModel;
+import src.View.CSFrame;
 
 public class CSController implements ActionListener {
     CSModel model;
@@ -95,7 +93,12 @@ public class CSController implements ActionListener {
                 frame.questionPanel.setVisible(true);
                 
                 CSModel.loadedQuestion =CSModel.loaded.getQuestion();
-                frame.questionPanel.qLabel.setText(CSModel.loadedQuestion.text);
+                if (CSModel.loadedQuestion == null) {
+                    frame.questionPanel.qLabel.setText("Course Finished");
+                }
+                else {
+                    frame.questionPanel.qLabel.setText(CSModel.loadedQuestion.text);
+                }
                 break;
         }
     }

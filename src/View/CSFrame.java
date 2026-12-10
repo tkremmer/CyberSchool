@@ -2,7 +2,6 @@ package src.View;
 
 import java.awt.*;
 import java.awt.event.ActionListener;
-import javax.smartcardio.Card;
 import javax.swing.BorderFactory;
 import javax.swing.JButton;
 import javax.swing.JFrame;
@@ -35,6 +34,7 @@ public class CSFrame extends JFrame{
         settings.setBorderPainted(false);
         settings.setForeground(Color.BLACK);
         settings.setFocusPainted(false);
+        setDefaultCloseOperation(EXIT_ON_CLOSE);
         
         topPanel = new JPanel(new FlowLayout(FlowLayout.LEFT));
         topPanel.add(settings);

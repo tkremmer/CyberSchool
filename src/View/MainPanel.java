@@ -11,7 +11,7 @@ public class MainPanel extends JPanel {
     public JToggleButton toggleBtn;
 
     public void toggleMode() {
-        toggleBtn.setText(toggleBtn.isSelected()? "ON" : "OFF");
+        toggleBtn.setText(toggleBtn.isSelected()? "GAME ON" : "GAME OFF");
         toggleBtn.setForeground(toggleBtn.isSelected()? Color.BLACK : Color.red);
     }
 
@@ -28,7 +28,7 @@ public class MainPanel extends JPanel {
         startBtn.setFocusPainted(false);
 
 
-        toggleBtn = new JToggleButton("OFF");
+        toggleBtn = new JToggleButton("GAME OFF");
         toggleBtn.addActionListener(listener);
         toggleBtn.setActionCommand("toggle");
         toggleBtn.setSize(30, 30);
@@ -36,6 +36,7 @@ public class MainPanel extends JPanel {
         toggleBtn.setBackground(Color.lightGray);
         toggleBtn.setBorderPainted(false);
         toggleBtn.setFocusPainted(false);
+        
 
         JLabel title = new JLabel("CyberSchool");
 
