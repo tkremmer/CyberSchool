@@ -7,12 +7,12 @@ public class SpielAufgabe {
     private String tipp;
     private boolean tippGenutzt;
 
-    public SpielAufgabe() {
-        this.beschreibung = "";
-        this.geloest = false;
-        this.loesung = "Loesung";
-        this.tipp = "Tipp";
-        this.tippGenutzt = false;
+    public SpielAufgabe(String beschreibung, boolean geloest, String loesung, String tipp, boolean tippgenutzt) {
+        this.beschreibung = beschreibung; 
+        this.geloest = geloest;
+        this.loesung = loesung;
+        this.tipp = tipp;
+        this.tippGenutzt = tippgenutzt;
     }
 
     public int berechnePunkte() {
@@ -34,7 +34,7 @@ public class SpielAufgabe {
         else {
             return false;
         }
-    }
+    }   
     public String getBeschreibung() {
         return this.beschreibung;
     }
