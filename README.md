@@ -2,7 +2,7 @@
 
 #### 1 Inhalt:
 
-CyberSchool ist ein kleien Cybersecurity ctf like simulator mit theorie input und einem interaktiven spiele modus;
+CyberSchool ist ein kleiner Cybersecurity ctf like simulator mit theorie input und einem interaktiven spiel modus;
 
 #### Autoren:
 
@@ -10,4 +10,4 @@ CyberSchool ist ein kleien Cybersecurity ctf like simulator mit theorie input un
 
 - gpatarinski
 
-- gbittner
+- gbittner (Der beste und fleißigste DEV)
