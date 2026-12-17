@@ -74,6 +74,10 @@ public class CSController implements ActionListener {
                 break;
             case "tipp":
                 frame.questionPanel.tippLabel.setText(CSModel.loadedQuestion.tip);
+                break;
+            case "switch":
+                frame.questionPanel.setQuestionVisible(true);
+                break;
 
              case "submit":
 
@@ -82,14 +86,21 @@ public class CSController implements ActionListener {
                     frame.questionPanel.input.setText("");
                     frame.questionPanel.tippLabel.setText("");
                     CSModel.points++;
+                    frame.questionPanel.setQuestionVisible(false);
                     frame.pointLabel.setText(Integer.toString(CSModel.points));
                 }
                  
                 CSModel.loadedQuestion = CSModel.loaded.getQuestion();
+
                 if ( CSModel.loadedQuestion == null) {
-                    frame.questionPanel.qLabel.setText("Course finished");
+                    frame.questionPanel.switchBtn.setVisible(false);
+                    frame.questionPanel.theoryLabel.setText("Course finished");
+
+                } else {
+                    frame.questionPanel.theoryLabel.setText(CSModel.loadedQuestion.theory);
+                    frame.questionPanel.qLabel.setText(CSModel.loadedQuestion.text);
                 }
-                frame.questionPanel.qLabel.setText(CSModel.loadedQuestion.text);
+
                 break;
             default:
                 CSModel.loadByName(e.getActionCommand());
@@ -99,12 +110,17 @@ public class CSController implements ActionListener {
                 frame.appPanel.setVisible(false);
                 frame.spielPanel.setVisible(false);
                 frame.questionPanel.setVisible(true);
-                
+
+                frame.questionPanel.setQuestionVisible(false);
+
+
                 CSModel.loadedQuestion =CSModel.loaded.getQuestion();
                 if (CSModel.loadedQuestion == null) {
-                    frame.questionPanel.qLabel.setText("Course Finished");
+                    frame.questionPanel.switchBtn.setVisible(false);
+                    frame.questionPanel.theoryLabel.setText("Course Finished");
                 }
                 else {
+                    frame.questionPanel.theoryLabel.setText(CSModel.loadedQuestion.theory);
                     frame.questionPanel.qLabel.setText(CSModel.loadedQuestion.text);
                 }
                 break;
