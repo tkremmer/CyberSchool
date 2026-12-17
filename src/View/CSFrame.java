@@ -2,10 +2,7 @@ package src.View;
 
 import java.awt.*;
 import java.awt.event.ActionListener;
-import javax.swing.BorderFactory;
-import javax.swing.JButton;
-import javax.swing.JFrame;
-import javax.swing.JPanel;
+import javax.swing.*;
 
 /**
  * CSView
@@ -16,6 +13,7 @@ public class CSFrame extends JFrame{
     public QuizPanel quizPanel;
     public SpielPanel spielPanel;
     public JPanel topPanel;
+    public JLabel pointLabel = new JLabel("0");
     public QuestionPanel questionPanel;
     int visible = 0;
 
@@ -73,6 +71,7 @@ public class CSFrame extends JFrame{
         content.add(spielPanel);
         content.add(questionPanel);
         content.add(settingsPanel);
+        add(pointLabel, BorderLayout.EAST);
         add(content, BorderLayout.CENTER);
         add(topPanel, BorderLayout.NORTH);
 

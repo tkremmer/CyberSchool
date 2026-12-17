@@ -72,16 +72,24 @@ public class CSController implements ActionListener {
                 frame.spielPanel.setVisible(false);
                  frame.questionPanel.setVisible(false);
                 break;
-                
+            case "tipp":
+                frame.questionPanel.tippLabel.setText(CSModel.loadedQuestion.tip);
+
              case "submit":
-                CSModel.loadedQuestion.answered = true;
+
+                if (CSModel.loadedQuestion.answer.equals(frame.questionPanel.input.getText())) {
+                    CSModel.loadedQuestion.answered = true;
+                    frame.questionPanel.input.setText("");
+                    frame.questionPanel.tippLabel.setText("");
+                    CSModel.points++;
+                    frame.pointLabel.setText(Integer.toString(CSModel.points));
+                }
                  
                 CSModel.loadedQuestion = CSModel.loaded.getQuestion();
                 if ( CSModel.loadedQuestion == null) {
                     frame.questionPanel.qLabel.setText("Course finished");
                 }
                 frame.questionPanel.qLabel.setText(CSModel.loadedQuestion.text);
-                CSModel.points++;
                 break;
             default:
                 CSModel.loadByName(e.getActionCommand());

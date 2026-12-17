@@ -1,6 +1,7 @@
 package src.Model;
 
 public class Question {
+    public String theory;
     public String text;
     public String answer;
     public String tip;

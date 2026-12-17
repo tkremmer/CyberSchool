@@ -18,7 +18,6 @@
                     return;
                 }
             }
-            return ;
         }
 
         public static void loadCourses(String filename)  {
@@ -26,9 +25,7 @@
                 Gson gson = new Gson();
                 String data = Files.readString(Path.of(filename));
                 courses  = gson.fromJson(data, Course[].class);
-                return;
             } catch(Exception e) {
-                return;
             }
         }
     }
