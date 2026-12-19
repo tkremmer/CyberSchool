@@ -5,7 +5,7 @@ public class Question {
     public String text;
     public String answer;
     public String tip;
-     public Boolean answered = false;
+    public Boolean answered = false;
 
     public Question() {}
 }

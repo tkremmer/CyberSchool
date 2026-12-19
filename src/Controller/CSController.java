@@ -2,6 +2,8 @@ package src.Controller;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 import java.io.File;
+import java.util.Random;
+
 import javax.swing.*;
 import src.Model.CSModel;
 import src.View.CSFrame;
@@ -12,7 +14,8 @@ public class CSController implements ActionListener {
     JFileChooser chooser = new JFileChooser();
     
     public CSController() {
-        CSModel.loadCourses("root.json");
+        CSModel.loadCourses("courses.json");
+        CSModel.loadGames("games.json");
         frame = new CSFrame(this);
     }
 
@@ -29,12 +32,15 @@ public class CSController implements ActionListener {
                 chooser.setDialogTitle("Select config");
                 chooser.showOpenDialog(frame);
                 File file = chooser.getSelectedFile();
-                break;}
+                break;
+            }
             case "toggle":
                 frame.appPanel.toggleMode();
                 break;
             case "start":
                 if (frame.appPanel.toggleBtn.isSelected()) { // spiel modus
+                    CSModel.loadedGame = new Random().nextInt(0, CSModel.games.length);
+                    frame.spielPanel.loadGame();
                     frame.settingsPanel.setVisible(false);
                     frame.topPanel.setVisible(false);
                     frame.appPanel.setVisible(false);
@@ -63,6 +69,8 @@ public class CSController implements ActionListener {
                 frame.appPanel.setVisible(true);
                 frame.spielPanel.setVisible(false);
                 frame.questionPanel.setVisible(false);
+                break;
+            case "gamefinish":
                 break;
             case "exitCourses":
                 frame.topPanel.setVisible(false);
@@ -112,7 +120,6 @@ public class CSController implements ActionListener {
                 frame.questionPanel.setVisible(true);
 
                 frame.questionPanel.setQuestionVisible(false);
-
 
                 CSModel.loadedQuestion =CSModel.loaded.getQuestion();
                 if (CSModel.loadedQuestion == null) {

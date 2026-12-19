@@ -1,0 +1,79 @@
+[
+    {
+        "name": "mail",
+        "desc": "Oh nein, Max hat eine Email geschickt bekommen, dass sein Bankkonto geloescht wird, und weiss nicht, was er tun soll",
+        "task": "Gib deine Email ein, um die Email auch zu bekommen, und finde heraus, wohin der Link wirklich fuehrt",
+        "inputs": [{"text": "email"}, {"text": "antwort"}],
+        "answer": "<domain>"
+    },
+    {
+        "name": "port",
+        "desc": "Auf diesem Rechner laeuft ein geheimer Server",
+        "task": "Finde heraus, auf welchem Port der Server laeuft",
+        "inputs": [{"text": "port"}],
+        "answer": "<port>"
+    },
+    {
+        "name": "xss",
+        "desc": "Auf Max' Blog kann jeder Kommentare schreiben",
+        "task": "Bring die Seite dazu, eine Meldung anzuzeigen, und gib die Flag ein",
+        "inputs": [{"text": "flag"}],
+        "answer": "CS{xss_gefunden}"
+    },
+    {
+        "name": "sql",
+        "desc": "Das ist der Admin-Login vom Schulportal, aber niemand kennt das Passwort",
+        "task": "Log dich ohne Passwort ein und gib die Flag ein",
+        "inputs": [{"text": "flag"}],
+        "answer": "CS{sql_injection}"
+    },
+    {
+        "name": "osint",
+        "desc": "Vittori teilt gern alles ueber sich im Internet, und ihr Passwort hat sie aus genau diesen Infos gebaut",
+        "task": "Schau dir Vittoris Profil an und finde Benutzername und Passwort heraus",
+        "inputs": [{"text": "username"}, {"text": "password"}],
+        "answer": "lisa:Bello2009"
+    },
+    {
+        "name": "default",
+        "desc": "Du hast die Login-Seite eines Routers gefunden, dessen Besitzer nach dem Einrichten nie etwas geaendert hat",
+        "task": "Log dich mit den Standard-Zugangsdaten ein",
+        "inputs": [{"text": "username"}, {"text": "password"}],
+        "answer": "admin:admin"
+    },
+    {
+        "name": "hash",
+        "desc": "Aus einer geleakten Datenbank haben wir diesen MD5-Hash: a2b0ef405bae8278b51270241c4084c5",
+        "task": "Finde mit der Wortliste das Passwort hinter dem Hash",
+        "inputs": [{"text": "password"}],
+        "answer": "sonnenschein"
+    },
+    {
+        "name": "aes",
+        "desc": "Wir haben eine verschluesselte Datei abgefangen",
+        "task": "Hier ist die Datei gespeichert, key = <base64>. Gib den entschluesselten Text ein",
+        "inputs": [{"text": "text"}],
+        "answer": "<cleartext>"
+    },
+    {
+        "name": "caesar",
+        "desc": "Ein alter roemischer Feldherr hat diese Nachricht hinterlassen: glh dqwzruw lvw mxolxv",
+        "task": "Entschluessle die Nachricht und gib die Antwort ein",
+        "inputs": [{"text": "antwort"}],
+        "answer": "julius"
+    },
+    {
+        "name": "linux",
+        "desc": "Du wachst in einem fremden Linux-System auf und weisst nicht, wer du bist",
+        "task": "Finde deinen Namen heraus und was du heute kochen wolltest",
+        "inputs": [{"text": "name"}, {"text": "gericht"}],
+        "answer": "<name>:<gericht>"
+    },
+    {
+        "name": "config",
+        "desc": "Die Entwickler von CyberSchool haben beim Programmieren geschlampt und alle Antworten in einer config datei gespeichert",
+        "task": "Finde die Antwort zu dieser Aufgabe",
+        "inputs": [{"text": "antwort"}],
+        "answer": "CS{nie_antworten_in_dateien}"
+    }
+]
